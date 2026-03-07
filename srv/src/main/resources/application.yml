@@ -1,0 +1,7 @@
+spring:
+  batch:
+    jdbc:
+      initialize-schema: always # 自动创建 Spring Batch 需要的元数据表
+  datasource:
+    url: "jdbc:h2:mem:testdb"
+    driver-class-name: org.h2.Driver

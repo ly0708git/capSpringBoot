@@ -1,0 +1,17 @@
+
+---
+# spring:
+#   config.activate.on-profile: default
+#   sql.init.platform: h2
+# cds:
+#   data-source.auto-config.enabled: false
+
+spring:
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: always
+  sql:
+    init:
+      mode: always # 强制启动时初始化脚本
