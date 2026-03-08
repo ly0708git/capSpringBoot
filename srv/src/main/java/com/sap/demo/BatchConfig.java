@@ -26,6 +26,7 @@ public class BatchConfig {
         return new FlatFileItemReaderBuilder<BookText>()
                 .name("bookReader")
                 .resource(new FileSystemResource("../db/data/demo-Books_texts.csv"))
+                // .linesToSkip(1) // 跳过第一行的列名
                 .delimited()
                 .names("ID", "locale", "title", "descr")
                 .targetType(BookText.class)
